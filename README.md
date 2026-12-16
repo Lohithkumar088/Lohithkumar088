@@ -1,5 +1,5 @@
 <!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Lohith%20Kumar%20V&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Full%20Stack%20Developer%20%E2%80%A2%20Cloud%20%26%20DevOps&descAlignY=58&descSize=20" width="100%"/>
+<img src="./assets/header.svg" width="100%" alt="Lohith Kumar V - Java Full Stack Developer"/>
 
 <p align="center">
   <a href="https://github.com/Lohithkumar088">
@@ -226,4 +226,4 @@ flowchart LR
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+Let's+build+something+together+%F0%9F%A4%9D" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="./assets/footer.svg" width="100%"/>
