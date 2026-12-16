@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 56px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; opacity: 0; animation: fadeUp 1.2s ease-out 0.2s forwards; }
+      .sub   { font: 500 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #36BCF7; opacity: 0; animation: fadeUp 1.2s ease-out 0.8s forwards; letter-spacing: 1px; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg)"/>
+
+  <path fill="#36BCF7" fill-opacity="0.18">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 190 Q300 150 600 190 T1200 190 V240 H0 Z;
+              M0 190 Q300 230 600 190 T1200 190 V240 H0 Z;
+              M0 190 Q300 150 600 190 T1200 190 V240 H0 Z"/>
+  </path>
+  <path fill="#ffffff" fill-opacity="0.10">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 205 Q300 235 600 205 T1200 205 V240 H0 Z;
+              M0 205 Q300 175 600 205 T1200 205 V240 H0 Z;
+              M0 205 Q300 235 600 205 T1200 205 V240 H0 Z"/>
+  </path>
+
+  <text class="title" x="600" y="110" text-anchor="middle">Lohith Kumar V</text>
+  <text class="sub" x="600" y="152" text-anchor="middle">Java Full Stack Developer • Cloud &amp; DevOps</text>
+</svg>
