@@ -197,7 +197,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lohithkumar088&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="380" src="./assets/undraw_developer-activity_4zqd.svg" alt="Developer activity illustration by unDraw" />
 </p>
 
 ## 🧩 LeetCode
