@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lohithkumar088/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:lohithkumarvinoth@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://lohithkumar088.github.io/Lohith-Kumar-Profile/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/Lohith_855/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://www.linkedin.com/in/lohithkumar088/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:lohithkumarvinoth@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://lohithkumar088.github.io/Lohith-Kumar-Profile/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/Lohith_855/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 </p>
 
 <p align="center">
@@ -25,51 +25,62 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
+I build web applications with **Java, Spring Boot and React**. I especially enjoy working on what happens after a user clicks a button, from validating a request to saving the right data and deploying the service on AWS.
 
 ```java
 public class Lohith {
-
-    String role     = "Java Full Stack Developer";
-    String focus    = "Cloud & DevOps";
+    String role = "Java Full Stack Developer";
     String location = "Bengaluru, India";
-    String degree   = "B.E. CSE (2026), First Class with Distinction";
-
-    String[] backend  = {"Java", "Spring Boot", "REST APIs", "JDBC", "Maven"};
-    String[] frontend = {"React.js", "JavaScript", "HTML", "CSS"};
-    String[] cloud    = {"AWS EC2", "S3", "RDS", "VPC", "ECS", "ALB", "Auto Scaling"};
-    String[] devops   = {"Docker", "Jenkins", "Git", "Linux"};
-
-    String learning   = "Microservices, Kubernetes, Terraform, System Design";
-    String funFact    = "100+ LeetCode problems solved in Java";
+    String focus = "Cloud & DevOps";
+    String[] learning = {
+        "Microservices", "System Design",
+        "Kubernetes", "Terraform", "GitHub Actions"
+    };
 }
 ```
 
-<br clear="right"/>
+**Education** · B.E. in Computer Science and Engineering, 2026 · First Class with Distinction  
+**Problem solving** · [100+ LeetCode problems solved in Java](https://leetcode.com/u/Lohith_855/)
 
----
+## 🚀 Featured Projects
+
+### AeroFleet · Aircraft maintenance simulation
+
+What happens after an aircraft warning comes in? In this simulation, controllers review fictional alerts, assign cases to engineers and track progress. Engineers can open their assigned cases on a phone.
+
+**Java 21 · Spring Boot · React · PostgreSQL** · Private repository
+
+### Zepto Clone · Grocery delivery
+
+Shoppers can browse products by category, update their cart, place orders and review past purchases. The React storefront connects to a Spring Boot API backed by MySQL.
+
+**Java · Spring Boot · React · TypeScript · MySQL · Docker** · Private repository
+
+### [Intelligent Quiz Management System ↗](https://github.com/Lohithkumar088/INTELLIGENT-QUIZ-MANAGEMENT-SYSTEM)
+
+Learners choose a topic and difficulty, take an AI-assisted quiz and review their results and feedback. The application also tracks activity across attempts.
+
+**Python · Django** · Public repository
+
+### [AI Personal Assistant ↗](https://github.com/Lohithkumar088/Real-time-Personal-Assistant-Chatbot)
+
+During my HCL internship, I built a chatbot that sends user questions through a Flask backend to the Hugging Face Inference API.
+
+**Python · Flask · Hugging Face** · Public repository
+
+## 💼 Experience
+
+| Internship | Company | Period |
+|---|---|---|
+| Java Full Stack Intern | Besant Technologies | Jan – Jul 2026 |
+| Software Development Intern | HCL Technologies | Feb – Apr 2025 |
 
 ## 🛠️ Tech Stack
 
-<p align="center"><b>Backend & Frontend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,react,js,html,css,wordpress&perline=9" />
-</p>
-
-<p align="center"><b>Cloud & DevOps</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,linux,git,github,bash&perline=9" />
-</p>
-
-<p align="center"><b>Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=idea,vscode,postman,python&perline=9" />
-</p>
-
-<p align="center"><b>Currently learning</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kubernetes,terraform,githubactions&perline=9" />
-</p>
+- **Backend** · Java, Spring Boot, REST APIs, JDBC, Maven, Python, Django, Flask
+- **Frontend** · React, TypeScript, JavaScript, HTML, CSS
+- **Databases** · PostgreSQL, MySQL
+- **Cloud & DevOps** · AWS, Docker, Jenkins, Git, Linux, Bash
 
 <details>
 <summary><b>☁️ AWS services I've used (click to expand)</b></summary>
@@ -88,123 +99,22 @@ public class Lohith {
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 Zepto Clone
-**Online grocery delivery platform**
-
-Product catalog, category listings, real-time cart, order placement and order history, backed by a relational MySQL schema. Containerized with Docker.
-
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-
-[**View repo →**](https://github.com/Lohithkumar088/REPLACE_WITH_REPO)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Intelligent Quiz System
-**AI-powered quiz platform**
-
-Automated MCQ generation, authentication, timed tests, scoring and AI-generated explanations. Dockerized and deployed on AWS EC2.
-
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-
-[**View repo →**](https://github.com/Lohithkumar088/REPLACE_WITH_REPO)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📷 ScanCrunch
-**Full-stack web app**
-
-Built the email OTP verification module end to end, working on the payment module, and fixed CORS and API base-URL issues across environments.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-
-[**View repo →**](https://github.com/Lohithkumar088/REPLACE_WITH_REPO)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Personal Assistant
-**Real-time chatbot (HCL internship)**
-
-A real-time personal assistant chatbot built on the Hugging Face API.
-
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-
-[**View repo →**](https://github.com/Lohithkumar088/REPLACE_WITH_REPO)
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Experience
-
-| Role | Company | Period |
-|---|---|---|
-| ☕ **Java Full Stack Intern** | Besant Technologies | Jan 2026 – Jul 2026 |
-| 🤖 **Software Development Intern** | HCL Technologies | Feb 2025 – Apr 2025 |
-
----
-
-## 🎯 Learning Path
-
-```mermaid
-flowchart LR
-    A[☕ Java] --> B[🌱 Spring Boot] --> C[🔗 REST APIs] --> D[🗄️ MySQL]
-    D --> E[🐳 Docker] --> F[⚙️ CI/CD] --> G[☁️ AWS]
-    G --> H[☸️ Kubernetes] --> I[🏗️ Terraform] --> J[🧩 Microservices]
-
-    classDef done fill:#2ea44f,stroke:#2ea44f,color:#fff;
-    classDef next fill:#36BCF7,stroke:#36BCF7,color:#000;
-    class A,B,C,D,E,F,G done;
-    class H,I,J next;
-```
-
-<sub>🟢 Working with &nbsp;·&nbsp; 🔵 Learning now</sub>
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lohithkumar088&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lohithkumar088&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img alt="GitHub activity" height="170" src="https://github-readme-stats.vercel.app/api?username=Lohithkumar088&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img alt="Languages in public repositories" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lohithkumar088&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lohithkumar088&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="380" src="./assets/undraw_developer-activity_4zqd.svg" alt="Developer activity illustration by unDraw" />
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Lohithkumar088&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🧩 LeetCode
 
 <p align="center">
   <a href="https://leetcode.com/u/Lohith_855/">
-    <img src="https://leetcard.jacoblin.cool/Lohith_855?theme=dark&font=Fira%20Code&ext=heatmap" />
+    <img alt="LeetCode activity" src="https://leetcard.jacoblin.cool/Lohith_855?theme=dark&font=Fira%20Code&ext=heatmap" />
   </a>
 </p>
 
